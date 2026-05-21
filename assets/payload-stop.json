@@ -1,0 +1,7 @@
+{
+  "hook_event_name": "Stop",
+  "session_id": "example-session",
+  "cwd": "C:/work/example-repo",
+  "stop_hook_active": false,
+  "last_assistant_message": "Implemented the change and verified tests."
+}
